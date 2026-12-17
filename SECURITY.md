@@ -1,4 +1,4 @@
-# Security Policy ( Recommendations )
+# Security Policy
 
 ## Reporting a vulnerability
 

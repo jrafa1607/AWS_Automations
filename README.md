@@ -15,7 +15,7 @@ Organizations with dozens of AWS accounts need the same questions answered in ev
 
 | Pillar | How the scripts support it |
 | :--- | :--- |
-| 🛡️ **Security** | 17 read-only posture checks |
+| 🛡️ **Security** | 16 read-only posture checks and 1 safe fix |
 | 📋 **Inventory** | One report per resource type |
 | 🧯 **Safe operations** | Dry run by default, typed confirmation |
 | 📈 **Scale** | Every account and region in one run |
@@ -102,8 +102,8 @@ DRY_RUN=false ./security/enforce_s3_versioning.sh
 
 ---
 
-#### ⚖️ Intellectual Property (IP) Notice
+#### ⚖️ License
 
-All source code and documentation in this repository are the exclusive Intellectual Property of the author. All rights reserved. Use of this content for academic or professional purposes must include proper citation and attribution. To report a vulnerability, see [`SECURITY.md`](SECURITY.md).
+This work is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for non-commercial purposes, such as study, teaching and internal security assessments, as long as you give appropriate credit. Commercial use requires prior written permission from the author. See [`LICENSE`](LICENSE). To report a vulnerability, see [`SECURITY.md`](SECURITY.md).
 
-**Copyright © 2026 [João Rafael](https://www.linkedin.com/in/jrafa1607/).**
+**Copyright © 2026 [João Rafael Gonçalves Evangelista](https://www.linkedin.com/in/jrafa1607/).**

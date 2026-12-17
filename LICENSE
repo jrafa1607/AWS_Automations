@@ -1,0 +1,27 @@
+Copyright (c) 2026 João Rafael Gonçalves Evangelista
+
+AWS Cloud Automations: multi-account AWS CLI scripts for security posture
+checks, inventory, and safe operations
+https://github.com/jrafa1607/AWS_Automations
+
+This work (scripts, tests and documentation) is licensed under the Creative
+Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material.
+
+Under the following terms:
+  - Attribution: you must give appropriate credit, provide a link to the
+    license, and indicate if changes were made.
+  - NonCommercial: you may not use the material for commercial purposes
+    without prior written permission from the author.
+
+No warranties are given. The scripts are provided "as is". Read each script
+before running it, test changes in non-production accounts first, and only
+assess AWS accounts you own or are authorized to assess.
+
+Full legal code:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-NC-4.0
